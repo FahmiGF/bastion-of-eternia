@@ -1,0 +1,145 @@
+================================================================================
+🏰 BASTION OF ETERNIA - MASTERPLAN EXPANSION V: ETERNAL KINGDOMS 🏰
+Massive Content Expansion, Admin Control Center, Advanced Bosses, New Towers,
+Map Editor 2.0, Accessibility 2.0 & Complete System Stabilization
+================================================================================
+
+1. NEW CAMPAIGN EXPANSION — THE ETERNAL KINGDOMS (18 WORLDS & 204 STAGES):
+   - Menambahkan 6 World Baru (World 13 hingga 18) dengan total 60 Stage Baru:
+     * World 13: The Obsidian Kingdom (Molten Caverns & Ash Fields) - Boss: Varkhaz
+     * World 14: Crystalheim (Prismatic Glaciers & Spire Peaks) - Boss: Crystalheart Titan
+     * World 15: The Drowned Dominion (Sunken Cities & Deep Trench) - Boss: Nymara
+     * World 16: Hollow Sanctuary (Forgotten Catacombs & Ghost Temples) - Boss: Hollow Saint
+     * World 17: The Mechanical Age (Clockwork Citadels & Steam Forges) - Boss: Mechanus Prime
+     * World 18: Eternity's Crown (The Astral Apex & Sovereign Core) - Boss: Aetherion
+   - Total Campaign kini menjangkau 18 DUNIA TAKTIS dengan 204 STAGE LENGKAP!
+   - 10 Secret Levels dengan syarat penemuan unik dan hadiah eksklusif.
+   - 10 Mekanisme Lingkungan Stage Baru:
+     * Moving Path, Ancient Switches, Mana Storm, Frozen Ground, Ruined Bridges,
+       Crystal Barriers, Portal Network, Ancient Guardian, Resource Wells, Dark Zones.
+
+2. THE SOVEREIGN COLLECTION — 24 BOSS BARU (TOTAL 54 MAJOR BOSSES):
+   - Menambahkan 24 Boss Sovereign dengan state machine 4-phase models authoritative:
+     1. Varkhaz, Lord of the Molten Core
+     2. The Crystalheart Titan
+     3. Nymara, Queen of the Depths
+     4. The Hollow Saint
+     5. Mechanus Prime
+     6. Aetherion, Sovereign of the Stars
+     7. The Ashen Colossus
+     8. Shard Queen Vespera
+     9. The Abyssal Leviathan
+     10. The Pale Bellkeeper
+     11. The Grand Automaton
+     12. Seraph of Eternity
+     13. The Molten Architect
+     14. The Prism Warden
+     15. The Forgotten Admiral
+     16. The Pale Matriarch
+     17. Chrono-Engine Omega
+     18. The Astral Judge
+     19. The Ember Monarch
+     20. The Crystal Devourer
+     21. The Abyssal Oracle
+     22. The Nameless Choir
+     23. The Eternal Machine
+     24. The First Sovereign
+   - 4 Tingkat Kesulitan Boss dengan Pengganda Stat & Affix Eksklusif:
+     * Normal (1.0x HP/DMG, 1.0x Reward)
+     * Veteran (1.8x HP, 1.3x DMG, 1.6x Reward, Armor Plating & Swift March)
+     * Nightmare (3.2x HP, 1.8x DMG, 2.5x Reward, Spell Shield & Void Thorns)
+     * Eternal (5.5x HP, 2.5x DMG, 4.0x Reward, Sovereign Shield, Apex Fury & Unstoppable)
+
+3. NEW ENEMY ECOSYSTEM (36 VARIAN MONSTER BARU):
+   - 12 Small Mobs: Ash Lurker, Molten Tick, Crystal Shardling, Quartz Miter, Mireling,
+     Coral Crawler, Spectral Wisp, Crypt Vermin, Steam Drone, Clockwork Spider, Astral Phantom, Starlight Mote.
+   - 12 Elite Enemies: Obsidian Golem, Magma Crawler, Prism Behemoth, Crystal Knight, Deepwater Siren,
+     Abyssal Angler, Hollow Templar, Ghost Inquisitor, Brass Siege Engine, Gear Sprinter, Star Weaver, Celestial Justiciar.
+   - 12 Specialists & Support: Fire Giant, Flame Sentinel, Shard Stalker, Quartz Sentry, Amethyst Warden,
+     Trench Eel, Abyssal Crab, Tomb Guardian, Crypt Shade, Bone Harvester, Chrono Shade, Sovereign Champion.
+
+4. TOWER ARSENAL EXPANSION (36 TOWER BARU, TOTAL 156+ MENARA UNIK):
+   - Menambahkan 6 Family Tower Baru dengan pohon upgrade 3-path 5-tier (Bloons TD 5-2-0 rule):
+     * Volcanic Family (6): Volcanic Mortar, Magma Spire, Pyroclastic Sentry, Lava Catapult, Obsidian Obelisk, Infernal Foundry.
+     * Crystal Family (6): Prismatic Prism, Crystal Repeater, Quartz Reflector, Geode Mortar, Gem Channeler, Singing Spire.
+     * Abyssal Family (6): Trench Harpooner, Tidal Monolith, Coral Barricade, Depth Charge Cannon, Siren Sanctuary, Abyssal Well.
+     * Mechanical Family (6): Brass Gatling, Steam Catapult, Clockwork Automaton, Tesla Dynamo, Cogwheel Workshop, Gear Refinery.
+     * Spectral Family (6): Phantom Ballista, Soul Urn, Crypt Vanguard, Bell of Lament, Ghost Mortar, Ossuary Shrine.
+     * Celestial Family (6): Solar Lance, Astral Beacon, Seraphic Bastion, Supernova Cannon, Zodiac Resonator, Stellar Observatory.
+   - 3 Cabang Spesialisasi Menara (Specialization Branches):
+     * Branch of Destruction: +30% Raw Strike Damage, +20% Critical Multiplier.
+     * Branch of Precision: +35% Range, +25% Attack Speed, Armor Penetration.
+     * Branch of Utility: +40% Aura Range, +20% Gold Generation, Cooldown Reduction.
+   - Papan Tantangan Tower Mastery (Tower Mastery Board) dengan hadiah Mastery Seals & Gelar Kehormatan.
+
+5. TOWER SPELLCRAFT 3.0 (30 MANTRA BARU DENGAN TRIGGER CERDAS):
+   - Menambahkan 30 Spell Baru di 6 Family Tower dengan aktivasi trigger otomatis:
+     * Triggers: 'boss_only', 'enemy_count', 'elite_target', 'surrounded', 'final_wave', 'manual'.
+   - Total Spell kini mencapai 70 Equippable Spells across 10 Categories!
+
+6. HERO EXPANSION & LEVEL 1-50 PROGRESSION (12 HERO BARU, TOTAL 39 COMMANDERS):
+   - 12 Commander Baru dengan 6 Skill Kit Lengkap & Sinergi Faksi:
+     1. Vaelora Flame Vanguard (Ignis, Human, Legendary)
+     2. Gorvath the Obsidian Breaker (Ignis, Dwarf, Epic)
+     3. Nerissa the Prismatic Oracle (Arcana, Elf, Legendary)
+     4. Korrin the Quartz Sentinel (Arcana, Construct, Rare)
+     5. Elowen of the Deep Trenches (Abyssal, Merfolk, Legendary)
+     6. Astrielle Tidewalker (Abyssal, Human, Epic)
+     7. Threx the Brass Tinkerer (Machina, Goblin, Epic)
+     8. Liora High Chronomancer (Machina, Human, Legendary)
+     9. Morgrin Warden of Hollow Graves (Umbra, Undead, Legendary)
+     10. Zeryth Soul Blade (Umbra, Undead, Epic)
+     11. Caldris Solar Dawn Arbiter (Solaris, Angel, Legendary)
+     12. Nymeria Sovereign of Starlight (Solaris, Angel, Mythic)
+   - Sistem Progresi Hero Level 1–50 dengan peningkatan stat bertahap dan master title.
+
+7. PROGRESI AKUN HINGGA LEVEL 150 & 9 MATA UANG EXPANSION:
+   - Kenaikan Cap Level Akun dari 100 menjadi 150 (Formula: EXP = 100 + 50L + 5L²).
+   - Multi-Hero Deployment hingga 12 Hero Slot pada Level 120/150.
+   - 9 Mata Uang & Token Spesialisasi:
+     * Obsidian Cores, Prism Shards, Abyssal Pearls, Gear Tokens, Spirit Fragments,
+       Astral Medallions, Mastery Seals, Hero Insignias, Crown Tokens.
+
+8. 10 MODE GAMEPLAY BARU & 7 SEASONAL EVENTS:
+   - 10 Game Modes:
+     Eternal Siege, Sovereign Rush, Tower Draft, Hero Expedition, Crystal Defense,
+     Mechanical Survival, Rift Marathon, Ancient Trials, Endless Eternia, Formation Gauntlet.
+   - 7 Seasonal Events:
+     The Molten Reckoning, The Prismatic Solstice, Tides of the Sovereign Trench,
+     The Clockwork Revolution, Hollow Soul Requiem, Celestial Apex Eclipse, The Grand Eternia Championship.
+
+9. BASTION COMMAND — ADMIN CONTROL CENTER (MODAL LENGKAP):
+   - Akses via tombol "Bastion Command" di Main Menu Lobby.
+   - Menghadirkan 11 modul operasional terpadu:
+     * Overview, Player & Currencies, Towers & Mastery, Sovereign Bosses, Campaign,
+       Heroes, Spellcraft, Economy, Live Monitoring & Analytics, QA Console, Backup & Recovery.
+   - Granular RBAC Permissions ('owner' | 'security_admin' | 'game_admin' | 'qa_tester' | 'content_admin' | 'viewer').
+   - Integrasi Logging Audit Trail ke Eternia Sentinel 3.0.
+
+10. MAP EDITOR 2.0 (INTERACTIVE LEVEL CREATOR):
+    - Akses via tombol "Map Editor 2.0" di Main Menu Lobby.
+    - Kanvas visual dengan desainer waypoint path (Spawn [S] ➔ Castle Gate [G]).
+    - Penempatan rintangan (Batu, Pohon, Air, Tembok).
+    - Kontrol biome cuaca dan pencahayaan (Clear/Rain/Ash/Snow/Sandstorm/Void Rift).
+    - Engine Validasi Map (memeriksa kontinuitas jalur, batas kanvas 800x500, wave dan gold awal).
+    - Simpan ke library `customMaps`, serta fitur Ekspor & Impor JSON.
+
+11. SETTINGS & ACCESSIBILITY 2.0:
+    - Akses via tombol "Settings 2.0" di Main Menu Lobby.
+    - Grafik: Preset Kualitas (Low/Medium/High/Ultra), Resolusi (720p/1080p/1440p/Native), Target FPS (30/60/120/144/Unlimited), Toggle Screen Shake.
+    - Audio: 5 Slider Volume terpisah (Master, Music, SFX, Voice, Ambient).
+    - Aksesibilitas: Mode Kontras Tinggi, Filter Buta Warna (Protanopia/Deuteranopia/Tritanopia), Subtitle Dialog, Toggle Angka Damage & Health Bar, Auto-Pause saat pindah tab.
+
+12. CARA MENJALANKAN & VERIFIKASI:
+    - Buka terminal PowerShell / Command Prompt di root direktori project.
+    - Jalankan seluruh 5 Test Suite (39 Uji Komprehensif):
+        npm --prefix bastion-of-eternia run test:all
+    - Jalankan Test Suite Khusus Expansion V:
+        npm --prefix bastion-of-eternia run test:expansion5
+    - Jalankan Production Build (Vite + TypeScript):
+        npm --prefix bastion-of-eternia run build
+    - Jalankan Development Server:
+        npm --prefix bastion-of-eternia run dev
+    - Atau jalankan file batch:
+        .\Buka_BastionOfEternia.bat
+================================================================================
